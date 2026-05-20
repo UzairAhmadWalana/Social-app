@@ -1,0 +1,37 @@
+.comments-section {
+  margin-top: 10px;
+  background-color: #1e293b;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.comment-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.comment-input input {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #334155;
+  color: white;
+}
+
+.comment-input button {
+  background-color: #38bdf8;
+}
+
+.comment {
+  background-color: #334155;
+  padding: 6px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.no-comments {
+  color: #94a3b8;
+  font-size: 14px;
+}
